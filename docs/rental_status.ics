@@ -41,10 +41,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:hachioji-20261220@library
 DTSTAMP:20261206T110024Z
-SEQUENCE:0
-LAST-MODIFIED:20261206T110024Z
+SEQUENCE:1
+LAST-MODIFIED:20261207T121404Z
 SUMMARY:返却：12冊
-DESCRIPTION:【返却（更新不可）】\n・AIに看取られる日\n・GROWTH\n・SDV革命\n・ビジネス安全保障\n・ルポ司法崩壊\n・国家安全保障とインテリジェンス\n・新左翼と天皇\n・日本海軍失敗の本質\n・検証安保法制10年目の真相\n・王国崩壊・自民党\n・自壊する保守\n・計算道具の歴史
+DESCRIPTION:【返却（更新可）】\n・AIに看取られる日\n・GROWTH\n・SDV革命\n・ビジネス安全保障\n・ルポ司法崩壊\n・国家安全保障とインテリジェンス\n・新左翼と天皇\n・日本海軍失敗の本質\n・検証安保法制10年目の真相\n・王国崩壊・自民党\n・自壊する保守\n・計算道具の歴史
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 END:VEVENT
